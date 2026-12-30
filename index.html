@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guatemala March 2027</title>
+<meta name="claude:search" content="Group trip page for friends travelling to Guatemala, March 9 to 17, 2027: Antigua, Acatenango and Lake Atitlán. Shows a countdown, flights, places to stay, a route map, a day-by-day itinerary with expandable cards, tickable to-do and packing lists, travel tips and Spanish phrases. Illustrated volcano and lake header with bright textile colours. Also: travel itinerary, trip planner, holiday guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;800&display=swap">
+<style>
+:root{--ink:#14263d;--blue:#17375e;--teal:#0b6e75;--pink:#c9265f;--sun:#ffc94d;--blush:#ffe3dd;--soft:#4b5a6d;--line:#d9dde3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:48px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,9vw,76px);font-weight:800}
+h2{font-size:clamp(32px,5vw,44px);font-weight:800}
+h3{font-size:21px;font-weight:600}
+p{margin:0;max-width:66ch}
+ul{margin:0;padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.band{padding:clamp(40px,6vw,72px) max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+.head{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-bottom:24px}
+.two{display:grid;gap:16px}
+.weave{height:28px;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28'%3E%3Cpath d='M0 0h56v3H0zM0 25h56v3H0z' fill='%23ffc94d'/%3E%3Cpath d='M14 5l9 9-9 9-9-9z' fill='%23fff'/%3E%3Cpath d='M14 10l4 4-4 4-4-4z' fill='%230b6e75'/%3E%3Cpath d='M42 5l9 9-9 9-9-9z' fill='%2317375e'/%3E%3Cpath d='M42 10l4 4-4 4-4-4z' fill='%23ffc94d'/%3E%3C/svg%3E") 50% 0 repeat-x}
+
+/* Overview */
+header{background:linear-gradient(#17375e,#3f5488 38%,#b9618a 66%,#ff9e80 88%);color:#fff;text-align:center}
+.intro{padding:clamp(36px,6vw,64px) 16px 0}
+.intro p{text-wrap:balance;margin:12px auto 0;font-size:18px}
+.intro .when{font-size:20px;font-weight:700}
+#count{display:flex;justify-content:center;gap:8px;margin:24px auto 0;max-width:400px}
+#count div{flex:1;background:#fff;color:var(--ink);border-radius:12px;padding:10px 4px 8px;font-size:14px;line-height:1.3}
+#count .big{display:block;font-size:32px;font-weight:800;font-variant-numeric:tabular-nums}
+.intro .dep{font-size:15px;margin-top:10px}
+header svg{display:block;width:100%;height:clamp(280px,40vw,460px);margin-top:-8px}
+header svg text{font:600 23px Figtree,system-ui,sans-serif;fill:#fff}
+@media(prefers-reduced-motion:no-preference){.lava{animation:glow 2.6s ease-in-out infinite alternate}}
+@keyframes glow{from{opacity:.65}to{opacity:1}}
+
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(calc(5vw - 12px),4px)}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:12px;min-height:48px;font-weight:600;text-decoration:none}
+nav a:hover{color:var(--pink)}
+
+/* Flights */
+.pass{border-radius:18px;background:var(--blue);color:#fff;display:grid}
+.pass.home{background:var(--pink)}
+.pass>div{padding:20px}
+.pass .top{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.leg{display:grid;grid-template-columns:auto minmax(24px,1fr) auto;gap:14px;align-items:center;margin-top:16px}
+.leg .big{font-size:clamp(38px,11vw,52px);font-weight:800}
+.leg i{height:0;border-top:2px dashed #fff}
+.leg div:last-child{text-align:right}
+.leg b{font-size:20px;display:block}
+.pass .foot{border-top:2px dashed #ffffff80}
+
+/* Stays */
+.stays{background:var(--teal);color:#fff}
+.nights{display:flex;gap:4px;margin-bottom:20px;color:var(--ink);font-weight:700;font-size:14px;line-height:1.25;text-align:center}
+.nights span{padding:12px 4px;border-radius:8px;background:#bfe6e2;display:grid;place-content:center}
+.nights .todo{background:var(--sun)}
+.card{background:#fff;color:var(--ink);border-radius:16px;padding:20px}
+.card.todo{background:var(--sun)}
+.card p{margin-top:8px}
+.see{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 18px;border-radius:22px;background:var(--pink);color:#fff;font-weight:600;text-decoration:none}
+.see:hover{background:var(--ink)}
+.card .d{font-weight:700;margin-top:6px}
+
+/* Route */
+.maps{display:grid;gap:16px}
+figure{margin:0}
+figure svg{display:block;width:100%;border-radius:16px;background:#e9efdf}
+figure text{font:700 14px Figtree,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+figcaption{font-weight:700;margin-bottom:8px}
+.legs{align-self:start}
+.legs li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.legs li:first-child{border:0;padding-top:0}
+.legs svg{width:36px;height:24px}
+.legs b{display:block}
+.legs a{display:inline-block;padding:10px 0;font-weight:600;color:var(--teal)}
+@media(min-width:680px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}.maps figure:first-child{grid-column:1/-1}}
+@media(min-width:900px){.maps{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr)}.maps figure:first-child{grid-column:auto}.legs{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}.legs li,.legs li:first-child{border:0;padding:8px 0;align-content:start}}
+
+/* Days */
+.days{background:var(--blush)}
+button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:#fff}
+details{background:#fff;border-radius:16px;margin-bottom:10px}
+summary{display:grid;grid-template-columns:56px minmax(0,1fr) 24px;gap:14px;align-items:center;padding:14px;cursor:pointer;list-style:none;border-radius:16px}
+summary::-webkit-details-marker{display:none}
+.date{border-radius:12px;color:#fff;text-align:center;padding:7px 0;font-size:14px;font-weight:600;line-height:1.2}
+.date .big{display:block;font-size:26px;font-weight:800}
+summary small{font-size:15px;color:var(--soft);display:block;margin-top:3px}
+summary svg{width:24px;transition:transform .2s}
+details[open] summary svg{transform:rotate(180deg)}
+.steps{padding:2px 18px 20px 84px}
+.steps li{padding:10px 0;border-top:1px solid var(--line)}
+.steps b{display:block}
+.now{display:inline-block;background:var(--pink);color:#fff;border-radius:10px;padding:0 9px;font:600 14px/22px Figtree,sans-serif;margin-left:6px;vertical-align:2px}
+@media(max-width:520px){.steps{padding-left:18px}}
+@media(prefers-reduced-motion:reduce){summary svg{transition:none}html{scroll-behavior:auto}}
+
+/* Checklists */
+.tasks{background:var(--sun)}
+.tally{font-weight:700}
+.list label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;min-height:52px;background:#fff;border-radius:12px;cursor:pointer}
+.list li{margin-bottom:8px}
+.list small{display:block;font-size:15px;color:var(--soft)}
+input{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--ink);border-radius:7px;background:#fff;cursor:pointer}
+input:checked{background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M5 11.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 50%/22px;border-color:var(--teal)}
+input:checked+span{text-decoration:line-through;color:var(--soft)}
+.note{font-size:15px;margin-top:12px}
+.pack .list label{background:#eaf5f4}
+.pack h3{margin:0 0 12px}
+
+/* Good to know */
+.know{background:var(--blue);color:#fff}
+.know h3{color:var(--sun);margin-bottom:6px}
+.tips{display:grid;gap:24px}
+.phr{margin-top:36px}
+.phr dl{margin:12px 0 0;display:grid;gap:0 32px}
+.phr dl div{border-top:1px solid #ffffff40;padding:10px 0}
+.phr dt{font-weight:700;font-size:18px}
+.phr dd{margin:0}
+footer{background:var(--blue);color:#fff;text-align:center;padding:28px 16px 36px}
+
+@media(min-width:680px){.two,.tips,.phr dl{grid-template-columns:repeat(2,minmax(0,1fr))}.nights{font-size:16px}}
+@media(min-width:1000px){.pk{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="intro">
+    <h1>Guatemala</h1>
+    <p class="when">March 9–17, 2027</p>
+    <p>Antigua, Acatenango and Lake Atitlán</p>
+    <div id="count" role="timer" aria-label="Countdown to departure"></div>
+    <p class="dep" id="dep">until we take off: Tue Mar 9, 18:25 Toronto time</p>
+  </div>
+  <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Acatenango and an erupting Volcán de Fuego above a lake with a small boat">
+    <defs>
+      <linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b9c9c"/><stop offset="1" stop-color="#0b6e75"/></linearGradient>
+      <linearGradient id="v1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#23406f"/><stop offset="1" stop-color="#2f5b86"/></linearGradient>
+      <linearGradient id="v2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3b3f70"/><stop offset="1" stop-color="#57608f"/></linearGradient>
+    </defs>
+    <path d="M0 330Q120 250 240 300T470 290T760 300T980 265T1200 310V420H0Z" fill="#a9668f"/>
+    <!-- Fuego -->
+    <g fill="#e9c3cb"><circle cx="757" cy="112" r="24"/><circle cx="782" cy="82" r="32"/><circle cx="822" cy="60" r="38"/><circle cx="870" cy="50" r="30"/></g>
+    <g fill="#c98fa8"><circle cx="765" cy="118" r="15"/><circle cx="796" cy="98" r="20"/><circle cx="838" cy="82" r="22"/></g>
+    <path d="M500 400Q660 310 728 148Q745 156 764 148Q830 310 1010 400Z" fill="url(#v2)"/>
+    <path d="M746 153Q756 151 764 148Q830 310 1010 400H800Q770 270 746 153Z" fill="#2c2f5a"/>
+    <g class="lava" fill="none" stroke-linecap="round"><path d="M744 152Q736 200 748 232T738 300" stroke="#ff5b3d" stroke-width="9"/><path d="M744 152Q738 196 747 224" stroke="#ffc94d" stroke-width="4"/><path d="M744 146Q738 118 718 106M746 144Q746 112 742 92M749 146Q756 122 772 114" stroke="#ff7a4d" stroke-width="5"/></g>
+    <!-- Acatenango -->
+    <path d="M150 410Q350 320 434 132Q450 118 468 134Q480 142 494 122Q512 108 530 126Q600 320 800 410Z" fill="url(#v1)"/>
+    <path d="M512 114Q522 116 530 126Q600 320 800 410H590Q560 260 512 114Z" fill="#152c50"/>
+    <text x="482" y="92" text-anchor="middle">Acatenango 3,976 m</text>
+    <text x="850" y="205">Fuego</text>
+    <path d="M0 385Q180 330 330 372T640 380T930 368T1200 350V430H0Z" fill="#12474f"/>
+    <!-- lake -->
+    <rect y="398" width="1200" height="122" fill="url(#lk)"/>
+    <g stroke="#ffb59c" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M690 416h110M720 432h50M700 450h90M330 424h70M420 484h90M860 470h110M180 470h80M1010 436h90"/></g>
+    <!-- lancha -->
+    <path d="M500 474Q600 490 716 470L704 482Q600 496 512 484Z" fill="#074a50"/>
+    <path d="M492 446Q600 460 722 436Q712 470 690 476H518Q500 468 492 446Z" fill="#fff"/>
+    <path d="M497 456Q600 469 717 448L713 456Q600 477 501 464Z" fill="#c9265f"/>
+    <path d="M536 412H664V450M536 412V450M600 412V452" stroke="#14263d" stroke-width="4" fill="none"/>
+    <path d="M524 414Q600 392 676 414Z" fill="#ffc94d"/>
+    <g fill="#14263d"><circle cx="562" cy="436" r="7"/><path d="M552 452q0-10 10-10t10 10z"/><circle cx="628" cy="436" r="7"/><path d="M618 452q0-10 10-10t10 10z"/></g>
+  </svg>
+</header>
+<div class="weave"></div>
+
+<nav aria-label="Sections"><a href="#flights">Flights</a><a href="#stays">Stays</a><a href="#route">Map</a><a href="#days">Day by day</a><a href="#todo">To-do</a><a href="#know">Good to know</a><a href="#packing">Packing</a></nav>
+
+<main>
+<section class="band" id="flights"><div class="in">
+  <div class="head"><h2>Flights</h2><p>Everyone is on the same flights.</p></div>
+  <div class="two">
+    <article class="pass">
+      <div>
+        <div class="top"><span>Out: Tue Mar 9</span><span>AC1300</span></div>
+        <div class="leg"><div><span class="big">YYZ</span><b>18:25</b>Toronto</div><i></i><div><span class="big">GUA</span><b>22:35</b>Guatemala City</div></div>
+      </div>
+      <div class="foot"><p>Leaves from Terminal 1 at Toronto Pearson. Our driver meets us at arrivals.</p></div>
+    </article>
+    <article class="pass home">
+      <div>
+        <div class="top"><span>Home: Wed Mar 17</span><span>UA258</span></div>
+        <div class="leg"><div><span class="big">GUA</span><b>22:57</b>Guatemala City</div><i></i><div><span class="big">EWR</span><b>05:30 Thu</b>Newark</div></div>
+      </div>
+      <div class="foot"><p>Lands Thu Mar 18, then we connect to Toronto. We clear US customs in Newark and usually have to re-check bags there.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band stays" id="stays"><div class="in">
+  <div class="head"><h2>Where we’re staying</h2></div>
+  <div class="nights" role="img" aria-label="Two nights in the Antigua Airbnb, one at base camp, one still to book, four at the lake house">
+    <span style="flex:2">Antigua<br>2 nights</span><span style="flex:1.25">Camp<br>1</span><span class="todo" style="flex:1.25">Book!<br>1</span><span style="flex:4">Lake house<br>4 nights</span>
+  </div>
+  <div class="two">
+    <article class="card"><h3>Antigua Airbnb</h3><p class="d">Tue Mar 9 – Thu Mar 11</p><p>Condominio Gravileas. Check-in from 3:00 PM Tuesday, checkout by 11:00 AM Thursday.</p><a class="see" href="https://www.airbnb.ca/rooms/1465985217553402950" aria-label="Antigua Airbnb: photos and details on Airbnb">See photos on Airbnb</a></article>
+    <article class="card"><h3>Acatenango base camp</h3><p class="d">Thu Mar 11</p><p>One night on the volcano with the tour company.</p></article>
+    <article class="card todo"><h3>Antigua: still to book</h3><p class="d">Fri Mar 12</p><p>We need one night in Antigua after the hike.</p></article>
+    <article class="card"><h3>Casita del Lago</h3><p class="d">Sat Mar 13 – Wed Mar 17</p><p>Lake house in Cerro de Oro, Lake Atitlán, with a pool, hot tub, lake access and kayaks. Rudy, the caretaker, can arrange boats. Shops in town are small, so we stock up on groceries on the way.</p><a class="see" href="https://www.airbnb.ca/rooms/37459666" aria-label="Casita del Lago: photos and details on Airbnb">See photos on Airbnb</a></article>
+  </div>
+</div></section>
+
+<section class="band" id="route"><div class="in">
+  <div class="head"><h2>Our route</h2></div>
+  <div class="maps">
+    <figure><figcaption>The whole trip</figcaption><svg id="m1" role="img" aria-label="Map of the route from Guatemala City airport west to Antigua, on to Acatenango, then north-west to Cerro de Oro on Lake Atitlán"></svg></figure>
+    <figure><figcaption>Around the lake</figcaption><svg id="m2" role="img" aria-label="Map of Lake Atitlán: Cerro de Oro on the south-east shore, Santiago Atitlán to the south-west, San Juan, Indian Nose and San Marcos on the north-west shore"></svg></figure>
+    <ul class="legs">
+      <li><svg aria-hidden="true"><path d="M2 12h32" stroke="#c9265f" stroke-width="5" stroke-linecap="round"/></svg><div><b>Airport and Antigua</b>About 35 km, 1 hour<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5893,-90.5292&amp;destination=14.5568,-90.7337&amp;travelmode=driving">Open in Google Maps</a></div></li>
+      <li><svg aria-hidden="true"><path d="M2 12h32" stroke="#c9265f" stroke-width="5" stroke-linecap="round"/></svg><div><b>Antigua and Cerro de Oro</b>About 85 km, 3 hours<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5568,-90.7337&amp;destination=14.6695,-91.1679&amp;travelmode=driving">Open in Google Maps</a></div></li>
+      <li><svg aria-hidden="true"><path d="M2 12h32" stroke="#17375e" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/></svg><div><b>Antigua to Acatenango</b>Drive to the trailhead, then hike to base camp and the summit</div></li>
+      <li><svg aria-hidden="true"><rect width="36" height="24" rx="6" fill="#0b6e75"/><path d="M5 12h26" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/></svg><div><b>Boats from the lake house</b>San Marcos, San Juan and Indian Nose</div></li>
+    </ul>
+  </div>
+  <p class="note">Cerro de Oro marks the village, not the exact house. The boat and hiking lines are approximate. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+</div></section>
+
+<section class="band days" id="days"><div class="in">
+  <div class="head"><h2>Day by day</h2><button id="all" type="button">Open all days</button></div>
+  <div id="dl"></div>
+</div></section>
+
+<section class="band tasks" id="todo"><div class="in">
+  <div class="head"><h2>To-do</h2><span class="tally" id="t-todo"></span></div>
+  <ul class="list" id="l-todo"></ul>
+  <p class="note">Ticks save in your own browser, so the rest of the group won’t see them.</p>
+</div></section>
+
+<section class="band know" id="know"><div class="in">
+  <div class="head"><h2>Good to know</h2></div>
+  <div class="tips">
+    <div><h3>Safety</h3><p>Avoid road travel after dark, pre-book drivers and keep valuables out of sight.</p></div>
+    <div><h3>Altitude</h3><p>Antigua and the lake both sit around 1,500 m. Take it easy the first day.</p></div>
+    <div><h3>Money</h3><p>Carry quetzales for markets, boats and tuk-tuks.</p></div>
+    <div><h3>Weather</h3><p>It’s dry season: warm days, and cold nights on the volcano.</p></div>
+    <div><h3>If something goes wrong</h3><p>Tourist assistance (PROATUR): 1500. Police: 110. Fire and ambulance: 122 or 123.</p></div>
+  </div>
+  <div class="phr"><h3>Useful Spanish</h3><dl id="ph"></dl></div>
+</div></section>
+
+<section class="band pack" id="packing"><div class="in">
+  <div class="head"><h2>Packing list</h2><span class="tally" id="t-pack"></span></div>
+  <div class="two pk" id="l-pack"></div>
+</div></section>
+</main>
+<div class="weave"></div>
+<footer><p style="margin:auto" class="big">¡Buen viaje!</p></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const C={a:'#c9265f',v:'#17375e',l:'#0b6e75'};
+const days=[
+ [9,'Tue','a','Fly to Guatemala','Toronto to Antigua',[['18:25','Take off from Toronto Pearson, Terminal 1.'],['22:35','Land in Guatemala City.'],['Around 11 PM','Pre-booked driver meets us at GUA. It’s about 1 hour to the Antigua Airbnb.']]],
+ [10,'Wed','a','Explore Antigua','Arch, market and viewpoint',[['Morning','Santa Catalina arch, La Merced and the Mercado Municipal.'],['Afternoon','Cerro de la Cruz viewpoint.'],['Evening','Acatenango gear check, then an early night.']]],
+ [11,'Thu','v','Hike Acatenango','Up to base camp at about 3,600 m',[['By 11 AM','Check out. Bags are stored with the tour company.'],['5–6 hours','Hike to base camp, about 3,600 m.'],['Night','Watch Volcán de Fuego erupt.'],['Optional','Fuego ridge add-on.']]],
+ [12,'Fri','v','Summit sunrise','Down to Antigua by early afternoon',[['Around 4 AM','Climb to the 3,976 m summit for sunrise.'],['Early afternoon','Back in Antigua after the descent. Time to recover.'],['Evening','Wander out for Lenten vigils and alfombra-making (carpets laid out on the streets).'],['Tonight’s bed','Still to book.']]],
+ [13,'Sat','l','To the lake','Antigua to Cerro de Oro',[['About 3 hours','Shuttle from Antigua to Cerro de Oro, with a supermarket stop.'],['Afternoon','Pool and lake.'],['Evening','Group dinner at the house.']]],
+ [14,'Sun','l','Indian Nose and San Marcos','Sunrise hike, then cliff jumping',[['Around 3:30 AM','Private boat for the Indian Nose sunrise hike.'],['Midday','Rest.'],['Afternoon','Boat to San Marcos for cliff jumping at Cerro Tzankujil.'],['Before dark','Back at the house.']]],
+ [15,'Mon','l','Cerro de Oro and Santiago','Hill climb, market and kayaks',[['Hill climb','Cerro de Oro, for the views, Mayan altar and caves.'],['Market','Santiago Atitlán.'],['On the water','Kayak or SUP from the house.']]],
+ [16,'Tue','l','San Juan La Laguna','Coffee, weaving and murals',[['By boat','Head to San Juan La Laguna.'],['In town','Coffee farm tour, weaving co-ops and murals.'],['Evening','Last night at the lake house.']]],
+ [17,'Wed','a','One last wander, then home','Lake to Antigua to the airport',[['About 3 hours','Check out and take the shuttle to Antigua.'],['Afternoon','Lunch and a last wander.'],['Around 5 PM','Leave for GUA.'],['22:57','Fly home via Newark.']]]
+];
+const todo=[
+ ['fri-stay','Book Friday Mar 12 accommodation in Antigua'],
+ ['acatenango','Book the Acatenango tour for Thu Mar 11 to Fri Mar 12','OX Expeditions recommended. Ask about a group rate, the Fuego add-on and bag storage.'],
+ ['pickup','Book airport pickup for Tuesday night'],
+ ['shuttles','Book the shuttles','Sat: Antigua to Cerro de Oro. Wed: Cerro de Oro to Antigua to GUA.'],
+ ['rudy-boat','Ask Rudy to arrange the Indian Nose boat'],
+ ['guest-count','Update the lake house guest count if needed']
+];
+const pack=[
+ ['For Acatenango',[['layers','Warm layers'],['jacket','Warm, windproof jacket'],['gloves','Gloves'],['hat','Warm hat'],['headlamp','Headlamp and spare batteries'],['shoes','Hiking shoes and thick socks'],['daypack','Daypack']]],
+ ['For the lake and town',[['swimsuit','Swimsuit'],['towel','Quick-dry towel'],['watershoes','Sandals or water shoes'],['light','Light clothes for warm days'],['sunscreen','Sunscreen'],['sunhat','Sun hat and sunglasses'],['bugs','Insect repellent']]],
+ ['Essentials',[['passport','Passport','Needed for Guatemala and for US customs in Newark.'],['insurance','Travel insurance details'],['cash','Bank card and some cash'],['bottle','Reusable water bottle'],['meds','Medications and a small first aid kit'],['power','Phone charger and power bank']]]
+];
+const phrases=[['Buenos días','Good morning'],['Por favor / Gracias','Please / Thank you'],['¿Cuánto cuesta?','How much is it?'],['La cuenta, por favor','The bill, please'],['¿Dónde está el baño?','Where is the bathroom?'],['¿A qué hora sale la lancha?','What time does the boat leave?'],['Somos un grupo','We’re a group'],['Más despacio, por favor','Slower, please'],['No, gracias','No, thank you'],['Necesito ayuda','I need help']];
+
+// Today, as seen in Guatemala (YYYY-MM-DD)
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Guatemala',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const iso=d=>'2027-03-'+String(d).padStart(2,'0');
+const live=days.some(d=>iso(d[0])===today);
+$('dl').innerHTML=days.map(([d,w,c,t,s,st])=>{const n=iso(d)===today;return `<details${n||(!live&&d===9)?' open':''}><summary><span class="date" style="background:${C[c]}">${w}<span class="big">${d}</span></span><span><h3>${t}${n?'<span class="now">Today</span>':''}</h3><small>${s}</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul class="steps">${st.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul></details>`}).join('');
+const ds=[...document.querySelectorAll('details')],lab=()=>{$('all').textContent=ds.every(d=>d.open)?'Close all days':'Open all days'};
+$('all').onclick=()=>{const o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o);lab()};
+ds.forEach(d=>d.addEventListener('toggle',lab));
+
+$('ph').innerHTML=phrases.map(([a,b])=>`<div><dt lang="es">${a}</dt><dd>${b}</dd></div>`).join('');
+
+// Route maps: [longitude, latitude] from OpenStreetMap
+const G={"air":[[-90.5303,14.5896],[-90.5302,14.5922],[-90.5244,14.5974],[-90.53,14.5982],[-90.5367,14.6057],[-90.5392,14.6029],[-90.5443,14.6073],[-90.5431,14.6066],[-90.5579,14.5943],[-90.5721,14.5752],[-90.5762,14.5643],[-90.576,14.5573],[-90.5786,14.5495],[-90.5842,14.5417],[-90.5846,14.5435],[-90.6035,14.542],[-90.6172,14.545],[-90.6197,14.5511],[-90.6374,14.5609],[-90.6397,14.5697],[-90.6439,14.5754],[-90.6543,14.5815],[-90.6627,14.5833],[-90.667,14.5789],[-90.684,14.5759],[-90.6933,14.5654],[-90.6993,14.5671],[-90.7054,14.5602],[-90.7164,14.5582],[-90.7332,14.5583],[-90.7337,14.5564]],"shuttle":[[-90.7337,14.5564],[-90.7342,14.5573],[-90.7322,14.5573],[-90.7321,14.5628],[-90.7388,14.5659],[-90.7416,14.571],[-90.7419,14.5747],[-90.7449,14.5745],[-90.7472,14.5863],[-90.7563,14.5982],[-90.7599,14.5988],[-90.7605,14.6015],[-90.772,14.6114],[-90.7784,14.6105],[-90.7832,14.6119],[-90.7984,14.6095],[-90.8029,14.61],[-90.8033,14.616],[-90.8067,14.6168],[-90.8054,14.6203],[-90.8122,14.6306],[-90.8165,14.6312],[-90.8298,14.6442],[-90.8334,14.6447],[-90.8418,14.6423],[-90.8495,14.6457],[-90.8554,14.6447],[-90.8577,14.6484],[-90.8616,14.6497],[-90.8671,14.6494],[-90.8873,14.6375],[-90.8927,14.6404],[-90.8961,14.6352],[-90.899,14.6382],[-90.9005,14.638],[-90.8998,14.6341],[-90.9015,14.6318],[-90.9068,14.6327],[-90.9107,14.6308],[-90.9139,14.6321],[-90.9173,14.6291],[-90.9366,14.638],[-90.9404,14.6408],[-90.9432,14.6457],[-90.9537,14.6533],[-90.9642,14.6575],[-90.9669,14.6622],[-90.9719,14.6605],[-90.9711,14.6585],[-90.9729,14.6609],[-90.979,14.66],[-90.9865,14.6639],[-90.9919,14.6699],[-90.9951,14.6704],[-90.9972,14.6677],[-90.9997,14.67],[-91.0011,14.6689],[-91.0036,14.6697],[-91.0083,14.6751],[-91.0081,14.6796],[-91.0159,14.6859],[-91.0166,14.6852],[-91.0294,14.7013],[-91.0305,14.6975],[-91.0341,14.6945],[-91.0332,14.6972],[-91.035,14.6974],[-91.0344,14.7016],[-91.0374,14.7024],[-91.0375,14.7053],[-91.0395,14.7077],[-91.0431,14.7087],[-91.0422,14.71],[-91.0541,14.71],[-91.0572,14.7082],[-91.06,14.7092],[-91.0619,14.7075],[-91.0629,14.7036],[-91.0666,14.7065],[-91.0677,14.705],[-91.0685,14.707],[-91.0693,14.7039],[-91.0735,14.7028],[-91.0757,14.6998],[-91.0761,14.704],[-91.0766,14.7019],[-91.0782,14.7041],[-91.0845,14.7035],[-91.0851,14.7054],[-91.0869,14.7036],[-91.0896,14.7036],[-91.0925,14.7058],[-91.0929,14.7089],[-91.0938,14.7059],[-91.1008,14.7038],[-91.0998,14.6909],[-91.1026,14.6831],[-91.1018,14.6796],[-91.1053,14.6788],[-91.1066,14.6766],[-91.1054,14.6749],[-91.1067,14.6686],[-91.1051,14.6644],[-91.1087,14.6645],[-91.1108,14.6619],[-91.1178,14.6468],[-91.1258,14.6348],[-91.129,14.6323],[-91.1325,14.6337],[-91.1356,14.6311],[-91.1345,14.622],[-91.139,14.6235],[-91.14,14.6253],[-91.1409,14.6245],[-91.1411,14.6175],[-91.1437,14.6198],[-91.1487,14.6198],[-91.145,14.6246],[-91.1425,14.6353],[-91.1464,14.6363],[-91.1489,14.641],[-91.1465,14.6419],[-91.1496,14.645],[-91.1569,14.6464],[-91.1585,14.6519],[-91.1575,14.6542],[-91.1594,14.6548],[-91.1576,14.659],[-91.1615,14.6603],[-91.1643,14.6634],[-91.1635,14.6652],[-91.168,14.6697]],"trail":[[-90.7337,14.5564],[-90.738,14.5562],[-90.7381,14.5539],[-90.7465,14.5464],[-90.7508,14.5318],[-90.766,14.5258],[-90.7716,14.5214],[-90.7847,14.518],[-90.7953,14.5243],[-90.8104,14.523],[-90.8212,14.5292],[-90.8287,14.5285],[-90.8268,14.531],[-90.833,14.5335],[-90.8378,14.5329],[-90.8358,14.5362],[-90.8415,14.5393],[-90.8469,14.5391],[-90.8447,14.5402],[-90.8471,14.5406],[-90.8474,14.5454],[-90.8593,14.5519],[-90.8599,14.5539],[-90.8629,14.5541],[-90.8671,14.5482],[-90.8699,14.5381],[-90.8761,14.5401],[-90.8774,14.538],[-90.8834,14.5367]],"lake":[[-91.2873,14.7031],[-91.282,14.695],[-91.2778,14.6963],[-91.2747,14.6936],[-91.2733,14.696],[-91.2696,14.6978],[-91.2699,14.6966],[-91.2672,14.6924],[-91.2656,14.6904],[-91.2643,14.6906],[-91.2621,14.6863],[-91.2596,14.6854],[-91.2552,14.6806],[-91.245,14.6763],[-91.2416,14.6724],[-91.2421,14.6703],[-91.2406,14.6677],[-91.2409,14.6659],[-91.237,14.6628],[-91.2403,14.6572],[-91.2392,14.6557],[-91.2356,14.6543],[-91.2349,14.6512],[-91.2385,14.6497],[-91.2395,14.648],[-91.2392,14.6463],[-91.241,14.644],[-91.24,14.6434],[-91.2401,14.6412],[-91.2419,14.6398],[-91.2447,14.6402],[-91.245,14.6367],[-91.2493,14.6348],[-91.252,14.6292],[-91.2551,14.6277],[-91.2557,14.6253],[-91.2542,14.621],[-91.2547,14.6142],[-91.2535,14.6122],[-91.2511,14.6128],[-91.244,14.6197],[-91.2422,14.623],[-91.2313,14.6333],[-91.2358,14.6359],[-91.2356,14.641],[-91.2335,14.6425],[-91.2307,14.6423],[-91.229,14.6439],[-91.2285,14.6468],[-91.2312,14.6472],[-91.232,14.6485],[-91.2297,14.6513],[-91.2264,14.6516],[-91.2267,14.6529],[-91.2297,14.6532],[-91.2291,14.6545],[-91.2278,14.6545],[-91.2289,14.6555],[-91.227,14.6589],[-91.2275,14.6618],[-91.224,14.6575],[-91.2221,14.6574],[-91.221,14.6582],[-91.2212,14.6614],[-91.2183,14.6622],[-91.2219,14.6644],[-91.214,14.6629],[-91.2127,14.6642],[-91.2166,14.664],[-91.2172,14.6648],[-91.2095,14.6675],[-91.2084,14.6667],[-91.2115,14.6642],[-91.2065,14.663],[-91.2057,14.6668],[-91.1999,14.6645],[-91.1984,14.6656],[-91.1995,14.6692],[-91.1975,14.6721],[-91.1954,14.6727],[-91.1933,14.6714],[-91.1925,14.673],[-91.1887,14.6717],[-91.1845,14.6743],[-91.1815,14.6725],[-91.1796,14.6732],[-91.1793,14.6723],[-91.1779,14.6739],[-91.1758,14.672],[-91.1748,14.6737],[-91.1732,14.6736],[-91.1713,14.6754],[-91.17,14.6739],[-91.169,14.6758],[-91.1664,14.6762],[-91.1641,14.6725],[-91.1651,14.6683],[-91.1629,14.6656],[-91.1597,14.6673],[-91.1608,14.6654],[-91.1598,14.664],[-91.1578,14.6653],[-91.1593,14.6625],[-91.1587,14.661],[-91.1546,14.6636],[-91.1545,14.6659],[-91.1525,14.6675],[-91.1526,14.6658],[-91.1503,14.6646],[-91.1535,14.662],[-91.1523,14.6603],[-91.1528,14.6581],[-91.15,14.6589],[-91.1527,14.6562],[-91.1446,14.6546],[-91.1437,14.6533],[-91.1451,14.6511],[-91.1435,14.652],[-91.142,14.6513],[-91.1424,14.6459],[-91.1395,14.6445],[-91.1392,14.6433],[-91.1423,14.643],[-91.1448,14.6386],[-91.1404,14.6385],[-91.1386,14.634],[-91.1364,14.6355],[-91.1347,14.644],[-91.132,14.6457],[-91.1349,14.6511],[-91.1328,14.6529],[-91.1284,14.6541],[-91.1261,14.6576],[-91.1273,14.6606],[-91.1262,14.6617],[-91.1216,14.6613],[-91.1188,14.6598],[-91.1168,14.6604],[-91.1158,14.6631],[-91.116,14.6683],[-91.1173,14.6705],[-91.1154,14.6745],[-91.1179,14.6765],[-91.1176,14.6797],[-91.1194,14.6867],[-91.1175,14.6895],[-91.1183,14.6907],[-91.1171,14.6957],[-91.119,14.6952],[-91.119,14.6972],[-91.1276,14.7004],[-91.1277,14.7026],[-91.1309,14.703],[-91.1301,14.7042],[-91.1314,14.7054],[-91.13,14.7079],[-91.1314,14.7096],[-91.1315,14.7141],[-91.1334,14.7193],[-91.1375,14.7222],[-91.1396,14.7213],[-91.1433,14.7302],[-91.1473,14.7324],[-91.1546,14.7329],[-91.1589,14.7347],[-91.1632,14.7405],[-91.1637,14.7462],[-91.168,14.7481],[-91.1699,14.748],[-91.1751,14.742],[-91.1796,14.7397],[-91.1845,14.7409],[-91.1874,14.743],[-91.1881,14.7421],[-91.192,14.7424],[-91.1937,14.7391],[-91.1968,14.7394],[-91.1993,14.7414],[-91.204,14.7397],[-91.2083,14.7407],[-91.2106,14.7396],[-91.213,14.7361],[-91.215,14.7369],[-91.2162,14.7359],[-91.2208,14.7362],[-91.2243,14.7323],[-91.2304,14.7308],[-91.2326,14.7279],[-91.2356,14.7308],[-91.2365,14.73],[-91.2388,14.7313],[-91.2433,14.7287],[-91.2429,14.724],[-91.2491,14.7218],[-91.2506,14.7225],[-91.2517,14.7215],[-91.2545,14.7238],[-91.2605,14.7201],[-91.2621,14.7235],[-91.2641,14.7243],[-91.2669,14.7215],[-91.2679,14.7177],[-91.2732,14.7137],[-91.2779,14.7135],[-91.2831,14.7116],[-91.2835,14.708],[-91.2867,14.7063],[-91.2873,14.7031]],"marcos":[[-91.17,14.6745],[-91.185,14.69],[-91.257,14.721]],"juan":[[-91.17,14.6745],[-91.185,14.69],[-91.265,14.706],[-91.282,14.6975]]};
+const chart=(id,[W,S,E,N],draw)=>{const v=$(id),go=()=>{const w=v.clientWidth;if(!w)return;
+ const k=w/(E-W),ky=k/Math.cos(14.6*Math.PI/180),h=Math.round((N-S)*ky),x=a=>(a-W)*k,y=b=>(N-b)*ky;
+ v.setAttribute('viewBox',`0 0 ${w} ${h}`);v.style.height=h+'px';
+ const line=(p,c,sw,da='')=>`<path d="M${p.map(([a,b])=>x(a).toFixed(1)+' '+y(b).toFixed(1)).join('L')}" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="${da}"/>`;
+ const area=p=>`<path d="M${p.map(([a,b])=>x(a).toFixed(1)+' '+y(b).toFixed(1)).join('L')}Z" fill="#0b6e75"/>`;
+ const text=(a,b,t,dx,dy,an='start')=>`<text x="${x(a)+dx}" y="${y(b)+dy}" text-anchor="${an}">${t}</text>`;
+ const stop=(a,b,c='#c9265f')=>`<circle cx="${x(a)}" cy="${y(b)}" r="7" fill="${c}" stroke="#fff" stroke-width="2.5"/>`;
+ const peak=(a,b)=>`<path d="M${x(a)-7} ${y(b)+5}L${x(a)} ${y(b)-6}L${x(a)+7} ${y(b)+5}Z" fill="#17375e" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>`;
+ v.innerHTML=draw({line,area,text,stop,peak})};
+ const ro=new ResizeObserver(go);ro.observe(v);go()};
+chart('m1',[-91.34,14.41,-90.45,14.81],({line,area,text,stop,peak})=>area(G.lake)+line(G.shuttle,'#fff',7)+line(G.air,'#fff',7)+line(G.shuttle,'#c9265f',4)+line(G.air,'#c9265f',4)+line([...G.trail,[-90.8758,14.5011]],'#17375e',4,'1 8')
+ +peak(-90.8807,14.4741)+peak(-90.8758,14.5011)+stop(-90.5292,14.5893)+stop(-90.7337,14.5568)+stop(-91.1679,14.6695)
+ +text(-91.2,14.748,'Lake Atitlán',0,-9,'middle')+text(-91.19,14.612,'Cerro de Oro',0,20,'middle')+text(-90.5292,14.6073,'Guatemala City',22,-12,'end')+text(-90.7337,14.5568,'Antigua',2,25)+text(-90.8758,14.5011,'Acatenango',-15,2,'end')+text(-90.8807,14.4741,'Fuego',-15,9,'end'));
+chart('m2',[-91.335,14.595,-91.095,14.77],({line,area,text,stop,peak})=>area(G.lake)+line(G.juan,'#fff',2.5,'6 6')+line(G.marcos,'#fff',2.5,'6 6')+line(G.shuttle,'#fff',7)+line(G.shuttle,'#c9265f',4)
+ +peak(-91.2973,14.7075)+stop(-91.2589,14.7245)+stop(-91.2867,14.6945)+stop(-91.2296,14.6389)+stop(-91.1679,14.6695)
+ +text(-91.2589,14.7245,'San Marcos',0,-14,'middle')+text(-91.2973,14.7075,'Indian Nose',-8,-14,'middle')+text(-91.2867,14.6945,'San Juan',0,24,'middle')+text(-91.2296,14.6389,'Santiago Atitlán',0,25,'middle')+text(-91.1679,14.6695,'Cerro de Oro',-10,20,'end'));
+
+const KEY='guate-2027-ticks';let saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const row=(g,[id,t,s])=>`<li><label><input type="checkbox" id="${g}-${id}"${saved[g+'-'+id]?' checked':''}><span>${t}${s?`<small>${s}</small>`:''}</span></label></li>`;
+$('l-todo').innerHTML=todo.map(x=>row('todo',x)).join('');
+$('l-pack').innerHTML=pack.map(([h,l])=>`<div><h3>${h}</h3><ul class="list">${l.map(x=>row('pack',x)).join('')}</ul></div>`).join('');
+const tally=()=>{for(const [g,w] of [['todo','done'],['pack','packed']]){const b=[...$('l-'+g).querySelectorAll('input')];$('t-'+g).textContent=`${b.filter(x=>x.checked).length} of ${b.length} ${w}`}};
+document.addEventListener('change',e=>{if(e.target.type!=='checkbox')return;saved[e.target.id]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(x){}tally()});
+tally();
+
+// 18:25 in Toronto on Mar 9 is still standard time (UTC-5)
+const go=Date.parse('2027-03-09T18:25:00-05:00');let timer;
+const tick=()=>{const s=Math.floor((go-Date.now())/1000);
+ if(s<=0){$('count').hidden=true;$('count').style.display='none';$('dep').textContent=today>'2027-03-18'?'What a trip.':'We’re off!';clearInterval(timer);return}
+ $('count').innerHTML=[[Math.floor(s/86400),'days'],[Math.floor(s/3600)%24,'hours'],[Math.floor(s/60)%60,'min'],[s%60,'sec']].map(([n,l])=>`<div><span class="big">${n}</span>${l}</div>`).join('')};
+timer=setInterval(tick,1000);tick();
+}
+</script>
+</body>
+</html>
